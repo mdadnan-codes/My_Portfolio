@@ -4,6 +4,13 @@
     margin: 0;
     padding: 0;
 }
+:root{
+    --bg: #2A1C12;
+    --walnut: #5B3F2B;
+    --gold: #F0C37A;
+    --amber: #FF8A1C;
+    --text: #FFF4E0;
+}
 
 body {
     background-color: #1f242d;
@@ -14,7 +21,7 @@ body {
 }
 
 a {
-    color: #fff;
+    color: var(--text);
     text-decoration: none;
 }
 
@@ -26,15 +33,12 @@ a {
     height: 15vh;
     min-height: 80px;
     padding: 25px 9%;
-    background: slateblue;
-
+    background: #252B36;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: nowrap;
-
     z-index: 100;
-
     visibility: hidden;
     opacity: 0;
     animation: show-content 1.5s linear forwards;
@@ -73,7 +77,7 @@ a {
 
 .navbody ul li:hover a,
 .navbody ul li:active a {
-    color: #7cf03d;
+    color: var(--amber);
 }
 
 
@@ -97,7 +101,6 @@ a {
     padding: 60px 9% 0;
     gap: 50px;
     color: #fff;
-
     visibility: hidden;
     opacity: 0;
     animation: show-content 1.5s linear forwards;
@@ -111,12 +114,14 @@ a {
 
 .homeinfo h1 {
     font-size: 55px;
+    color: var(--gold);
 }
 
 .homeinfo h2 {
     font-size: 32px;
     margin-top: -10px;
     display: inline-block;
+    color: var(--gold);
 }
 
 .homeinfo h2 span {
@@ -204,6 +209,7 @@ a {
 
 .footer {
     width: 100%;
+    background-color: #1f242d;
 }
 
 .footerinfo {
@@ -220,7 +226,7 @@ a {
 
 #heading h3 {
     width: 100%;
-    color: #fff;
+    color:#fff;
     font-size: 25px;
     font-weight: 600;
 }
@@ -513,3 +519,5 @@ a {
         font-size: 13px;
     }
 }
+
+
